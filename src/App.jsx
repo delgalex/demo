@@ -1,0 +1,35 @@
+import CalendarioCitas from "./components/CalendarioCitas"
+import SelectorCitas from "./components/SelectorCitas"
+import useCitas from "./hooks/useCitas"
+
+function App() {
+
+  const {} = useCitas
+  return (
+    <>
+      <div className="min-h-screen flex flex-col">
+        <header className="bg-yellow-200">
+          <h1 className="text-3xl font-bold text-center py-8">
+            Gestión de citas Médicas
+          </h1>
+        </header>
+        <main className="bg-yellow-200">
+
+          <div className="bg-orange-300 flex justify-center items-center">
+            <CalendarioCitas/>
+          </div>   
+
+          <div className="bg-orange-300 flex justify-center items-center">
+            <SelectorCitas/>
+          </div>
+
+        </main>
+        <footer className="bg-slate-400 flex justify-center items-center w-full py-8 mt-auto">
+            <p>Todos los derechos reservados</p>
+        </footer>
+      </div>
+    </>  
+  )
+}
+
+export default App
