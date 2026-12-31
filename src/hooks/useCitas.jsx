@@ -5,8 +5,18 @@ import{ citas_db } from "../data/citas_db.js"
 
 export default function useCitas(){
     const [listaDeCitas, setListaDeCitas] = useState(citas_db)
+    const [seleccionarCita, setSeleccionarCita] = useState('')
+    
+    const selectCita = (id)=>{
+        const citaSelect = listaDeCitas.find( cita => cita.id === id)
+        //console.log("Cita seleccionada:", citaSelect)
+        setSeleccionarCita(citaSelect)
+    }
+ 
     return{
-        listaDeCitas
+        listaDeCitas,
+        seleccionarCita,
+        selectCita
     }
 
 }

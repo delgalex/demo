@@ -10,8 +10,16 @@ export default function CalendarioCitas({listaDeCitas}) {
             {listaDeCitas.map( cita=>(
               <div
                 key={cita.id}
+                className="flex justify-center m-2 mb-2"
               >
-                <p>{`${cita.date}, ${cita.time}, ${cita.available ? '(Disponible)' : '(cancelar)' }`}</p>
+                <p>{`${cita.date}, ${cita.time}, ${cita.available ? '(Disponible)' : '' }`}</p>
+                {!cita.available && (
+                  <button
+                    className="ml-2 bg-red-500 text-white rounded px-2"
+                  >
+                    Cancelar
+                  </button>
+                )}
               </div>
             ))}
         </div>

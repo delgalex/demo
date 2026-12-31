@@ -4,7 +4,12 @@ import useCitas from "./hooks/useCitas"
 
 function App() {
 
-  const {listaDeCitas} = useCitas()
+  const {
+    listaDeCitas,
+    seleccionarCita,
+    selectCita
+  } = useCitas()
+
   return (
     <>
       <div className="min-h-screen flex flex-col">
@@ -22,7 +27,11 @@ function App() {
           </div>   
 
           <div className="bg-orange-300 flex justify-center items-center">
-            <SelectorCitas/>
+            <SelectorCitas
+              listaDeCitas={listaDeCitas}
+              seleccionarCita = {seleccionarCita}
+              selectCita = {selectCita}
+            />
           </div>
 
         </main>

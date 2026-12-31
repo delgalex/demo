@@ -1,5 +1,5 @@
 
-export default function SelectorCitas() {
+export default function SelectorCitas({listaDeCitas, seleccionarCita, selectCita}) {
   return (
     <>
 
@@ -10,9 +10,20 @@ export default function SelectorCitas() {
             </label> 
             <select 
               id="citas"
+              value={selectCita}
+              onChange={(e) => selectCita(Number(e.target.value))}
               className=" block mx-auto px-3 py-2 border-gray-300 bg-white rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm"
             >
                 <option value="">Seleccione...</option>
+                {listaDeCitas.map(cita=>(
+                  <option
+                    key={cita.id}
+                    value={cita.id}
+                    disabled = {!cita.available}
+                  >
+                    {`${cita.date}, ${cita.time} ${cita.available ? '(Disponible)' : '(No disponible)'}`}
+                  </option>
+                ))}
             </select>
         </div>
         <div className="bg-green-400 m-10  p-4 rounded-lg">
