@@ -4,7 +4,7 @@ import useCitas from "./hooks/useCitas"
 
 function App() {
 
-  const {listaDeCitas} = useCitas
+  const {listaDeCitas} = useCitas()
   return (
     <>
       <div className="min-h-screen flex flex-col">

@@ -1,5 +1,5 @@
 
-export default function CalendarioCitas(listaDeCitas) {
+export default function CalendarioCitas({listaDeCitas}) {
   return (
     <>
         <div className="bg-cyan-300 rounded-lg text-center">
