@@ -7,7 +7,7 @@ export default function CalendarioCitas() {
         </div>
         <div className="bg-lime-300 p-4 m-2 text-center rounded-l-lg">
             <h3 className="font-semibold mb-5">Citas disponibles:</h3>
-            <p>Citas par habilitar</p>
+            <p>Citas par habilitar las citas</p>
         </div>
     </>
   )
