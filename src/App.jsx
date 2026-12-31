@@ -4,19 +4,21 @@ import useCitas from "./hooks/useCitas"
 
 function App() {
 
-  const {} = useCitas
+  const {listaDeCitas} = useCitas
   return (
     <>
       <div className="min-h-screen flex flex-col">
         <header className="bg-yellow-200">
           <h1 className="text-3xl font-bold text-center py-8">
-            Gestión de citas Médicas
+            Gestión de citas Médicas demo
           </h1>
         </header>
         <main className="bg-yellow-200">
 
           <div className="bg-orange-300 flex justify-center items-center">
-            <CalendarioCitas/>
+            <CalendarioCitas
+              listaDeCitas={listaDeCitas}
+            />
           </div>   
 
           <div className="bg-orange-300 flex justify-center items-center">
